@@ -99,7 +99,5 @@ npm run dev
 npm run build
 ```
 
-## Submission reminder
-Submit your updated source code, architecture report, issue register, missing-feature report, security report, performance report, implementation summary, test evidence and AI interaction log.
-
-**Do not simply ask an AI agent to "fix the whole project." Investigate first, verify findings, and understand every important change.**
+## Solution
+  To see what changes are made to resolve the bugs, check RESOLVE_LOG.md.
